@@ -1,0 +1,226 @@
+Error: Width mismatch on port 'out' of reference to 'mux2_1' in 'instrFetch'. (LINK-3)
+Error: Unable to match ports of cell IF/handlingWhichBr ('mux2_1') to 'mux2_1_WIDTH64'. (LINK-25)
+Information: Updating design information... (UID-85)
+Warning: Design 'SCCPU' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path end
+        -delay max
+        -nets
+        -max_paths 200
+        -capacitance
+Design : SCCPU
+Version: S-2021.06-SP4
+Date   : Fri Mar 18 16:37:20 2022
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: NC0D8COM   Library: tcbn65gplustc0d8
+Wire Load Model Mode: segmented
+
+Endpoint                         Path Delay     Path Required     Slack
+------------------------------------------------------------------------
+IF/add4/addModule[16].oneAdder/clk_r_REG17_S1/D (DFQD2)     0.60 r     0.19    -0.41
+IF/add4/clk_r_REG18_S1/D (DFQD1)     0.59 r           0.19        -0.41
+IF/add4/clk_r_REG20_S1/D (DFQD1)     0.58 r           0.18        -0.40
+IF/add4/addModule[16].oneAdder/clk_r_REG19_S1/D (DFQD1)     0.57 r     0.19    -0.38
+IF/add4/clk_r_REG21_S1/D (DFQD1)     0.56 r           0.18        -0.38
+IF/add4/clk_r_REG22_S1/D (DFQD1)     0.54 r           0.18        -0.35
+IF/add4/clk_r_REG23_S1/D (DFQD1)     0.51 r           0.18        -0.32
+IF/add4/clk_r_REG24_S1/D (DFQD1)     0.48 r           0.18        -0.29
+IF/oldPC_reg/eachDff[20].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[17].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[18].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[19].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[21].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[22].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[23].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[24].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[25].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[26].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[27].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[28].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[29].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[30].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[31].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.28
+IF/oldPC_reg/eachDff[0].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.27
+IF/oldPC_reg/eachDff[1].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.39 r     0.12    -0.27
+IF/add4/clk_r_REG25_S1/D (DFQD1)     0.45 r           0.18        -0.26
+DP/AtoEXA/eachDff[17].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[18].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[19].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[21].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[22].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[23].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[24].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[25].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[26].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[27].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[28].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[29].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[30].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+DP/AtoEXA/eachDff[31].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.25
+IF/oldPC_reg/eachDff[10].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.37 r     0.12    -0.25
+IF/oldPC_reg/eachDff[13].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.37 r     0.12    -0.25
+IF/oldPC_reg/eachDff[11].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.37 r     0.12    -0.25
+IF/oldPC_reg/eachDff[12].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.37 r     0.12    -0.25
+IF/oldPC_reg/eachDff[14].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.36 r     0.12    -0.25
+DP/AtoEXA/eachDff[0].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.24
+DP/AtoEXA/eachDff[1].enDFF/d_ff/q_reg/D (DFQD1)     0.43 r     0.18    -0.24
+IF/oldPC_reg/eachDff[9].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.36 r     0.12    -0.24
+IF/oldPC_reg/eachDff[15].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.36 r     0.12    -0.24
+DP/AtoEXA/eachDff[20].enDFF/d_ff/q_reg/D (DFQD1)     0.42 r     0.19    -0.24
+IF/add4/clk_r_REG26_S1/D (DFQD1)     0.42 r           0.18        -0.23
+IF/oldPC_reg/eachDff[16].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.35 r     0.12    -0.23
+IF/oldPC_reg/eachDff[8].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.34 r     0.12    -0.22
+DP/AtoEXA/eachDff[9].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.22
+DP/AtoEXA/eachDff[10].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.22
+DP/AtoEXA/eachDff[13].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.22
+DP/AtoEXA/eachDff[11].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.22
+DP/AtoEXA/eachDff[12].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.22
+DP/AtoEXA/eachDff[14].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.22
+DP/PCtoEXPC/eachDff[20].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[17].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[18].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[19].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[21].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[22].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[23].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[24].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[25].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[26].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[27].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[28].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[29].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[30].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[31].enDFF/d_ff/q_reg/D (DFQD1)     0.40 r     0.18    -0.21
+DP/AtoEXA/eachDff[16].enDFF/d_ff/q_reg/D (DFQD1)     0.41 f     0.20    -0.21
+DP/PCtoEXPC/eachDff[0].enDFF/d_ff/q_reg/D (DFQD1)     0.39 r     0.18    -0.21
+DP/PCtoEXPC/eachDff[1].enDFF/d_ff/q_reg/D (DFQD1)     0.39 r     0.18    -0.21
+IF/add4/clk_r_REG0_S1/D (DFQD1)     0.39 r            0.18        -0.21
+IF/add4/clk_r_REG33_S1/D (DFQD1)     0.39 r           0.18        -0.21
+IF/add4/clk_r_REG27_S1/D (DFQD1)     0.39 r           0.18        -0.20
+DP/AtoEXA/eachDff[8].enDFF/d_ff/q_reg/D (DFQD1)     0.38 r     0.18    -0.19
+DP/AtoEXA/eachDff[15].enDFF/d_ff/q_reg/D (DFQD2)     0.40 f     0.20    -0.19
+DP/PCtoEXPC/eachDff[13].enDFF/d_ff/q_reg/D (DFQD1)     0.37 r     0.18    -0.18
+DP/PCtoEXPC/eachDff[11].enDFF/d_ff/q_reg/D (DFQD1)     0.37 r     0.18    -0.18
+DP/PCtoEXPC/eachDff[12].enDFF/d_ff/q_reg/D (DFQD1)     0.37 r     0.18    -0.18
+DP/PCtoEXPC/eachDff[9].enDFF/d_ff/q_reg/D (DFQD1)     0.38 f     0.20    -0.18
+DP/PCtoEXPC/eachDff[10].enDFF/d_ff/q_reg/D (DFQD1)     0.38 f     0.20    -0.18
+DP/PCtoEXPC/eachDff[14].enDFF/d_ff/q_reg/D (DFQD1)     0.38 f     0.20    -0.18
+DP/PCtoEXPC/eachDff[16].enDFF/d_ff/q_reg/D (DFQD1)     0.36 r     0.18    -0.17
+IF/add4/addModule[20].oneAdder/clk_r_REG12_S1/D (DFQD1)     0.34 r     0.17    -0.17
+DP/PCtoEXPC/eachDff[15].enDFF/d_ff/q_reg/D (DFQD1)     0.36 r     0.18    -0.17
+IF/add4/clk_r_REG28_S1/D (DFQD1)     0.35 r           0.18        -0.17
+IF/add4/addModule[17].oneAdder/clk_r_REG15_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[18].oneAdder/clk_r_REG14_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[19].oneAdder/clk_r_REG13_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[21].oneAdder/clk_r_REG11_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[22].oneAdder/clk_r_REG10_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[23].oneAdder/clk_r_REG9_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[24].oneAdder/clk_r_REG8_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[25].oneAdder/clk_r_REG7_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[26].oneAdder/clk_r_REG6_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[27].oneAdder/clk_r_REG5_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[28].oneAdder/clk_r_REG4_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[29].oneAdder/clk_r_REG3_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[30].oneAdder/clk_r_REG2_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/add4/addModule[31].oneAdder/clk_r_REG1_S1/D (DFQD1)     0.34 r     0.17    -0.17
+IF/oldPC_reg/eachDff[11].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.29 r     0.12    -0.17
+IF/oldPC_reg/eachDff[12].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.29 r     0.12    -0.17
+IF/oldPC_reg/eachDff[13].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.29 r     0.12    -0.17
+IF/oldPC_reg/eachDff[14].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.29 r     0.12    -0.17
+IF/oldPC_reg/eachDff[15].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.29 r     0.12    -0.17
+IF/oldPC_reg/eachDff[16].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.29 r     0.12    -0.17
+IF/oldPC_reg/eachDff[17].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.29 r     0.12    -0.17
+IF/oldPC_reg/eachDff[18].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.29 r     0.12    -0.17
+IF/oldPC_reg/eachDff[6].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.29 r     0.12    -0.17
+IF/oldPC_reg/eachDff[7].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.28 r     0.12    -0.16
+IF/oldPC_reg/eachDff[19].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.28 r     0.12    -0.16
+IF/oldPC_reg/eachDff[20].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.28 r     0.12    -0.16
+IF/oldPC_reg/eachDff[21].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.28 r     0.12    -0.16
+IF/oldPC_reg/eachDff[22].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.28 r     0.12    -0.16
+IF/oldPC_reg/eachDff[23].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.28 r     0.12    -0.16
+IF/oldPC_reg/eachDff[31].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.28 r     0.12    -0.16
+DP/PCtoEXPC/eachDff[8].enDFF/d_ff/q_reg/D (DFQD1)     0.34 r     0.19    -0.15
+IF/add4/clk_r_REG29_S1/D (DFQD1)     0.32 r           0.18        -0.14
+DP/AtoEXA/eachDff[7].enDFF/d_ff/q_reg/D (DFQD1)     0.32 r     0.18    -0.14
+IF/add4/addModule[16].oneAdder/clk_r_REG16_S1/D (DFQD1)     0.32 r     0.18    -0.13
+IF/add4/clk_r_REG30_S1/D (DFQD1)     0.32 r           0.18        -0.13
+DP/AtoEXA/eachDff[6].enDFF/d_ff/q_reg/D (DFQD1)     0.32 r     0.19    -0.13
+IF/oldPC_reg/eachDff[0].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[1].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[2].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[3].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[4].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[5].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[6].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[7].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[8].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[9].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[10].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[24].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[25].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[26].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[27].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[28].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[29].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[30].enDFF/d_ff/q_reg/CN (DFKCNQD1)     0.24 r     0.11    -0.13
+IF/oldPC_reg/eachDff[5].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.24 r     0.12    -0.12
+IF/oldPC_reg/eachDff[2].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.24 r     0.12    -0.12
+IF/oldPC_reg/eachDff[4].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.23 r     0.12    -0.11
+IF/add4/clk_r_REG31_S1/D (DFQD2)     0.29 r           0.18        -0.10
+DP/PCtoEXPC/eachDff[6].enDFF/d_ff/q_reg/D (DFQD1)     0.29 r     0.19    -0.10
+DP/PCtoEXPC/eachDff[7].enDFF/d_ff/q_reg/D (DFQD1)     0.29 r     0.19    -0.10
+DP/AtoEXA/eachDff[2].enDFF/d_ff/q_reg/D (DFQD1)     0.27 r     0.18    -0.09
+DP/AtoEXA/eachDff[5].enDFF/d_ff/q_reg/D (DFQD1)     0.27 r     0.19    -0.09
+DP/AtoEXA/eachDff[3].enDFF/d_ff/q_reg/D (DFQD1)     0.27 r     0.19    -0.08
+IF/oldPC_reg/eachDff[3].enDFF/d_ff/q_reg/D (DFKCNQD1)     0.20 r     0.12    -0.08
+DP/AtoEXA/eachDff[4].enDFF/d_ff/q_reg/D (DFQD1)     0.26 r     0.19    -0.08
+DP/PCtoEXPC/eachDff[5].enDFF/d_ff/q_reg/D (DFQD1)     0.24 r     0.19    -0.06
+DP/PCtoEXPC/eachDff[2].enDFF/d_ff/q_reg/D (DFQD1)     0.24 r     0.18    -0.05
+DP/PCtoEXPC/eachDff[3].enDFF/d_ff/q_reg/D (DFQD2)     0.24 r     0.19    -0.05
+DP/PCtoEXPC/eachDff[4].enDFF/d_ff/q_reg/D (DFQD1)     0.23 r     0.19    -0.05
+IF/add4/clk_r_REG32_S1/D (DFQD1)     0.20 r           0.18        -0.01
+DP/PCEXtoMEMPC/eachDff[3].enDFF/d_ff/q_reg/D (DFQD1)     0.17 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[0].enDFF/d_ff/clk_r_REG34_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[1].enDFF/d_ff/clk_r_REG35_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[2].enDFF/d_ff/clk_r_REG36_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[3].enDFF/d_ff/clk_r_REG37_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[4].enDFF/d_ff/clk_r_REG38_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[5].enDFF/d_ff/clk_r_REG39_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[6].enDFF/d_ff/clk_r_REG40_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[7].enDFF/d_ff/clk_r_REG41_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[8].enDFF/d_ff/clk_r_REG42_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[9].enDFF/d_ff/clk_r_REG43_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[10].enDFF/d_ff/clk_r_REG44_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[11].enDFF/d_ff/clk_r_REG45_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[12].enDFF/d_ff/clk_r_REG46_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[13].enDFF/d_ff/clk_r_REG47_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[14].enDFF/d_ff/clk_r_REG48_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[15].enDFF/d_ff/clk_r_REG49_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[16].enDFF/d_ff/clk_r_REG50_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[17].enDFF/d_ff/clk_r_REG51_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[18].enDFF/d_ff/clk_r_REG52_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[19].enDFF/d_ff/clk_r_REG53_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[20].enDFF/d_ff/clk_r_REG54_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[21].enDFF/d_ff/clk_r_REG55_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[22].enDFF/d_ff/clk_r_REG56_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[23].enDFF/d_ff/clk_r_REG57_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[24].enDFF/d_ff/clk_r_REG58_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[25].enDFF/d_ff/clk_r_REG59_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[26].enDFF/d_ff/clk_r_REG60_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[27].enDFF/d_ff/clk_r_REG61_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[28].enDFF/d_ff/clk_r_REG62_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[29].enDFF/d_ff/clk_r_REG63_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[30].enDFF/d_ff/clk_r_REG64_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[1].regis/eachDff[31].enDFF/d_ff/clk_r_REG65_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[2].regis/eachDff[0].enDFF/d_ff/clk_r_REG66_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[2].regis/eachDff[1].enDFF/d_ff/clk_r_REG67_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[2].regis/eachDff[2].enDFF/d_ff/clk_r_REG68_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[2].regis/eachDff[3].enDFF/d_ff/clk_r_REG69_S1/D (DFQD1)     0.16 f     0.20     0.04
+DP/rf/eachRegister[2].regis/eachDff[4].enDFF/d_ff/clk_r_REG70_S1/D (DFQD1)     0.16 f     0.20     0.04
+
+1

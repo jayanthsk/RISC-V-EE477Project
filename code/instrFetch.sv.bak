@@ -1,0 +1,82 @@
+`timescale 1ns/10ps
+
+//CurrBrState handles which type of Br is taken
+//Br taken handles whether a Br is taken or not
+module instrFetch(clk, rst, UncondBr, BrTaken, instruction);
+	//handling inputs and outputs
+	input logic clk, rst, BrTaken, UncondBr;
+	output logic [31:0] instruction;
+	
+	//handling PC and CondAddrs wires
+	logic [63:0] currPC, nextPC, add4PC;
+	logic [63:0] CondAddr19, BrAddr26, uncondBrMux, afterShift, shiftPC;
+	
+	//handling instr fetch
+	instructmem fetch (.address(currPC), .instruction, .clk);
+	
+	//handling PC update
+	Adder add4 (.A(currPC), .B(64'd4), .sum(add4PC));
+	
+	//extended values
+	signExtend #(.N(19)) SiEx19 (instruction[23:5], CondAddr19);
+	signExtend #(.N(26)) SiEx26 (instruction[25:0], BrAddr26);
+	
+	//handling BrUpdating
+	mux2x1_64b handlingBRTaken (.op1(BrAddr26), .op2(CondAddr19), .en(UncondBr), .out(uncondBrMux));
+										
+	//handling shift and add
+	//shift left 2 places
+	shifter shift (.value(uncondBrMux), .direction(1'b0), .distance(6'b000010), .result(afterShift));
+	
+	//add current PC and afterShift
+	Adder addShift (.A(currPC), .B(afterShift), .sum(shiftPC));
+	
+	//BrTaken decide add4PC or shiftPC
+	mux2x1_64b handlingWhichBr(.op1(add4PC), .op2(shiftPC), .en(BrTaken), .out(nextPC));
+	
+	//update PC
+	//need to check and see if this works properly
+	PC updatePC (.clk, .reset(rst), .oldPC(nextPC), .newPC(currPC));
+	
+endmodule 
+
+module instrFetchTB();
+	logic clk, rst, BrTaken, UncondBr;
+	logic [31:0] instruction;
+	instrFetch testing(.*);
+	
+	initial begin 
+		clk = 0;
+		forever #(100) clk = ~clk;
+	end
+	
+	always_comb begin
+		UncondBr=(instruction[31:26]==6'b000101) ? 1'b1: 1'b0;
+		BrTaken=(instruction[31:26]==6'b000101) ? 1'b1: 1'b0;
+	end
+	
+	integer i;
+	initial begin
+		rst<=1'b1; @(posedge clk);
+		rst<=1'b0; @(posedge clk);
+		
+		for(i=0; i<16; i++) begin
+			@(posedge clk);
+		end
+		$stop;
+	end
+endmodule
+
+module PC (clk, reset, oldPC, newPC);
+	input logic clk, reset;
+	input logic [63:0] oldPC;
+	output logic [63:0] newPC;
+	
+	genvar i;
+	generate 
+		for(i=0; i<64; i++) begin: PCmodule
+			D_FF dffCurr (.q(newPC[i]), .d(oldPC[i]), .reset, .clk);
+		end
+	endgenerate
+	
+endmodule

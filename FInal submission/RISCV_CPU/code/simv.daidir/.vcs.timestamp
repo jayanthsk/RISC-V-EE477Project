@@ -1,0 +1,139 @@
+0 
+36
++cli+1
++itf+/home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/vcsdp.tab
++memcbk
++v2k
++vcsd
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/home/lab.apps/vlsiapps_new//vcs/current/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/libvirsim.so /home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/liberrorinf.so /home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/libsnpsmalloc.so /home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/libvfs.so
+-Mout=simv
+-Msaverestoreobj=/home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=-ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/home/lab.apps/vlsiapps_new//vcs/current/include
+-Mxllcflags=
+-Xcbug=0x1
+-Xvcs_run_simv=1
+-debug=1
+-f SCCPU.include
+-full64
+-gen_obj
+-l
+-picarchive
+-sverilog
+-timescale=1ns/10ps
+/home/lab.apps/vlsiapps_new//vcs/current/linux64/bin/vcs1
+SCCPU.log
+SCCPU.include
+62
+XDG_SESSION_ID=12233
+XDG_RUNTIME_DIR=/run/user/968231
+XDG_DATA_DIRS=/homes/sakalisi/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+VRST_HOME=/home/lab.apps/vlsiapps_new//incisive/current
+VMR_MODE_FLAG=64
+VG_GNU_PACKAGE=/home/lab.apps/vlsiapps_new//vcs/current/gnu/linux
+VENDOR=unknown
+VC_STATIC_HOME=/home/lab.apps/vlsiapps_new//vc_static/current
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_LOG_FILE=SCCPU.log
+VCS_HOME=/home/lab.apps/vlsiapps_new//vcs/current
+VCS_EXEC_DONE=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/home/lab.apps/vlsiapps_new//vcs/current/linux64
+SYNOPSYS_LC_ROOT=/home/lab.apps/vlsiapps_new//lc/current
+SSH_TTY=/dev/pts/44
+SSH_CONNECTION=10.18.228.37 59630 128.95.215.151 22
+SSH_CLIENT=10.18.228.37 59630 22
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+SNPS_VCS_CLANG_PATH=/home/lab.apps/vlsiapps_new//vcs/current/linux64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=linux
+SKIP_OS_CHECKS=1
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+REMOTEHOST=10.18.228.37
+QT_GRAPHICSSYSTEM_CHECKED=1
+QTLIB=/usr/lib64/qt-3.3/lib
+QTINC=/usr/lib64/qt-3.3/include
+QTDIR=/usr/lib64/qt-3.3
+OVA_UUM=0
+OSTYPE=linux
+MODELSIM_TOOLS=/home/lab.apps/vlsiapps_new//modelsim/current/
+MGLS_LICENSE_FILE=27007@mentorls.s.uw.edu
+MGC_HOME=/home/lab.apps/vlsiapps_new//calibre/current
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+KRB5CCNAME=KEYRING:persistent:968231
+HSPICE=/home/lab.apps/vlsiapps_new//hspice/current/hspice
+HOSTTYPE=x86_64-linux
+HISTCONTROL=ignoredups
+GROUP=sakalisi
+EDA_TOOLS_PATH=/home/lab.apps/vlsiapps_new/
+EDA_CSHRC_PATH=/home/lab.apps/vlsiapps_new//cshrc
+CVS_RSH=ssh
+CLS_CDSD_COMPATIBILITY_LOCKING=NO
+CDS_Netlisting_Mode=Analog
+CDS_LOG_PATH=.
+CDS_LOAD_ENV=CWDElseHome
+CDS_LIC_FILE=27006@cadencels.s.uw.edu
+CDS_INST_DIR=/home/lab.apps/vlsiapps_new//virtuoso/current
+CDS_DEFAULT_BROWSER=firefox
+CDS_AUTO_64BIT=ALL
+CDSHOME=/home/lab.apps/vlsiapps_new//virtuoso/current
+CDSDIR=/home/lab.apps/vlsiapps_new//virtuoso/current/tools/dfII
+CDS=/home/lab.apps/vlsiapps_new//virtuoso/current
+CALIBRE_HOME=/home/lab.apps/vlsiapps_new//calibre/current
+ARCH=/home/lab.apps/vlsiapps_new//hspice/current/hspice/suse64
+0
+0
+28
+1646628426 ./forwarding.sv
+1646642190 ./instrFetch.sv
+1646721655 ./SCCPU.sv
+1646717876 ./instructmem.sv
+1646628426 ./Instrddecode.sv
+1646628426 ./datapath.sv
+1646641517 ./zeroExtend.sv
+1646628427 ./math.sv
+1646628426 ./datamem.sv
+1646628426 ./alu_slice.sv
+1646628426 ./alu.sv
+1646628426 ./adder_subtractor.sv
+1646641457 ./fullAdder.sv
+1646642330 ./regfile.sv
+1646628426 ./mux32x32_1.sv
+1646628426 ./mux32_1.sv
+1646628427 ./mux8_1.sv
+1646628426 ./decoder2_4.sv
+1646628426 ./decoder3_8.sv
+1646628427 ./enableDFF.sv
+1646628426 ./decoder5_32.sv
+1646641753 ./register.sv
+1646628426 ./dff.sv
+1646628427 ./mux4_1.sv
+1646628426 ./mux2_1.sv
+1242144499 /home/lab.apps/vlsiapps/kits/tsmc/N65RF/1.0c_cdb/digital/Front_End/verilog/tcbn65gplus_140b/tcbn65gplus.v
+1646718398 SCCPU.include
+1638245157 /home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/vcsdp.tab
+4
+1638257447 /home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/libvirsim.so
+1638246089 /home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/liberrorinf.so
+1638245983 /home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/libsnpsmalloc.so
+1638246086 /home/lab.apps/vlsiapps_new//vcs/current/linux64/lib/libvfs.so
+1646722333 simv.daidir
+-1 partitionlib

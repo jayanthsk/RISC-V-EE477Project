@@ -1,0 +1,5 @@
+DEFINE analogLib $CDSHOME/tools/dfII/etc/cdslib/artist/analogLib
+DEFINE basic $CDSHOME/tools/dfII/etc/cdslib/basic
+
+DEFINE tsmcN65 /home/lab.apps/vlsiapps/kits/tsmc/N65LP/tsmcN65/
+DEFINE tcbn65gplus /home/lab.apps/vlsiapps/kits/tsmc/N65RF/1.0c/digital/Back_End/cdk/tcbn65gplus_200a_oa/tcbn65gplus

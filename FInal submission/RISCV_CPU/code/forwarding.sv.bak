@@ -1,0 +1,6 @@
+module forwarding(Aa_Reg, Ab_Reg, Aw_Ex, RegWe_Ex, Aw_Mem, RegWe_Mem);
+
+
+
+
+endmodule

@@ -1,0 +1,1 @@
+vcs -f SCCPU.include +v2k -R +lint=all -sverilog -full64 -debug_pp -timescale=1ns/10ps -l SCCPU.log ; dve -full64 -vpd vcdplus.vpd & ; 	dc_shell -f syn.tcl ; cd APR3 ;	icc2_lm_shell < icc2_lm_shell.tcl ; icc2_shell -gui -f icc2_shell.tcl

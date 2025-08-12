@@ -1,0 +1,26 @@
+EE 477 Final Project: Study and Implementation of a RISC-V Processor
+
+The following project is our design and implementation of a RISC-V Processor. 
+To see the instruction set we implemented(RV32I), refer to the spec: https://riscv.org/wp-content/uploads/2017/05/riscv-spec-v2.2.pdf
+This repository contains our source code, and scripts and results from synthesis, simulation, APR, and optimizations.
+
+Directory
+	/benchmarks:
+		This folder contains benchmarks containing binary programs for RISC-V processors running the RV32I ISA. 
+		These benchmarks test the functionality of the instructions implemented on our processor.
+	/code:
+		This folder contains our source files for the RISC-V processor. SCCPU.sv is the top-level file for our design.
+		This folder also contains our synthesis scripts(syn.tcl, verilog.tcl, etc...)
+		To perform synthesis and APR, run the following commands:
+			vcs -f SCCPU.include +v2k -R +lint=all -sverilog -full64 -debug_pp -timescale=1ns/10ps -l SCCPU.log ; 
+			dve -full64 -vpd vcdplus.vpd & ;     
+			dc_shell -f syn.tcl ; cd APR3 ;    
+			icc2_lm_shell < icc2_lm_shell.tcl ; 
+			icc2_shell -gui -f icc2_shell.tcl ;
+		/APR:
+			The APR folders contains the output files and scripts from the APR process
+		/Reports:
+			Contains the reports as a result from APR and optimizations
+		/Results: 
+			Contains synthesized RTL of our top-level design
+

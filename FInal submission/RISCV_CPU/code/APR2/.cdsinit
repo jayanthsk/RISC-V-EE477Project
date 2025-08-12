@@ -1,0 +1,76 @@
+sstatus(writeProtect nil)
+let((skillPath)
+   skillPath = strcat(
+    ". ~ "
+    prependInstallPath("samples/techfile ")
+   )
+   setSkillPath(skillPath)
+)
+
+let((bindKeyFileList file path saveSkillPath)
+   bindKeyFileList = '(
+    "leBindKeys.il"
+    "schBindKeys.il"
+   )
+   path = strcat(
+    ".   ~   "
+    prependInstallPath("local ")
+    prependInstallPath("samples/local")
+   )
+   saveSkillPath=getSkillPath()
+   setSkillPath(path)
+   foreach(file bindKeyFileList
+    if(isFile(file) then
+       loadi(file)
+    )
+   )
+   setSkillPath(saveSkillPath)
+)
+printf("END OF USER CUSTOMIZATION\n")
+
+;;/* Environment Settings */
+schSetEnv("tsgTemplateType" "artist")
+awvSetOptionValue("mode" "strip")
+awvSetOptionValue("displayGrids" t)
+
+;;/* Customization */
+hiSetFilterOptions(t t t t t t t)
+hiGetCIWindow()->displayMouseBinding = t
+hiGetCIWindow()->scrollBars = t
+hiGetCIWindow()->infix = nil
+hiGetCIWindow()->displayMouseBinding = t
+hiSetUndoLimit(10)
+hiSetMultiClickTime(500)
+hiFormApply(hiSysProps)
+
+leSetEnv("modalCommands" t)
+leSetEnv("displayRefPoint" t)
+leSetEnv("gravityOn" t)
+leSetEnv("gravityType" list("centerline" "edge" "vertex" "end"))
+leSetEnv("gravityAperture" 3.0)
+leSetEnv("gravityDepth" 20)
+leSetEnv("flattenMode" "one level")
+leSetEnv("flattenPCells" t)
+leSetEnv("xSnap" 0.005)
+leSetEnv("ySnap" 0.005)
+
+;;/*TSMC 40 Athro Setup*/
+;;load("/home/chenxh/tsmc40_patched/athrSpectreNetlistProc.il")
+;;setenv FAB_PROC tsmc40lp
+
+
+;;/* Setup Calibre */
+printf("Setting Up Calibre Now!!!\n")
+
+mgc_home=getShellEnvVar("MGC_HOME")
+if( mgc_home!=nil && isDir(mgc_home) && isReadable(mgc_home) then
+    ; Load calibre.skl for Cadence versions 4.4 and greater
+    load(strcat(mgc_home "/shared/pkgs/icv/tools/queryskl/calibre.skl"))
+else
+    ; MGC_HOME is not set
+    printf("Calibre Skill Interface not loaded.\n")
+)
+
+asimenv.startup projectDir string "/tmp/xindil_sim/"
+
+

@@ -1,0 +1,4 @@
+module SCCPU(clk);
+	input logic clk;
+	
+endmodule 

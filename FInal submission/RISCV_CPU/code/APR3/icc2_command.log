@@ -1,0 +1,115 @@
+#@ # 
+#@ # Running icc2_shell Version S-2021.06-SP4 for linux64 -- Nov 25, 2021
+#@ # Date:   Fri Mar 18 16:37:49 2022
+#@ # Run by: sakalisi@linux-lab-041.ece.uw.edu
+#@ 
+
+gui_set_pref_value -category {SelectByNamePalette} -key {ObjectType} -value {Logical Cells}
+source -echo -verbose icc2_shell.tcl
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPin -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPASiteArray -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPACore -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPlacementAttraction -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showVoltageArea -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showWiringGrid -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRPGroup -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRPKeepout -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRouteCorridorShape -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showManufacturingShape -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showContactRegion -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRailAnalysisTap -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showTextObject -value true
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {146.460 51.590}
+win_set_filter -visible -class cell -filter {hard_macro_margin hard_margin route_blockage_margin soft_margin}
+win_set_filter -visible -class pseudo_bump -filter {deleted}
+win_set_filter -visible -class voltage_area -filter {guardband}
+win_set_filter -visible -class site_row -filter {io}
+win_set_filter -visible -class trackdef -filter {non_preferred} -layer {}
+win_set_filter -visible -class placement_blockage -filter {wiring} -layer {0-37}
+win_set_filter -expand_cell_types {soft_macro  }
+win_set_select_class -visible {cell pin port bound rp_group rp_blockage tap routing_blockage shaping_blockage pg_region manufacturing_shape bump_region pseudo_bump pin_blockage routing_corridor_shape block_shielding placement_attraction voltage_area topology_node topology_edge topology_repeater annotation_shape core_area die_area site_row site_array text edit_group shape via via_region terminal fill_cell trackdef placement_blockage }
+win_set_filter -class cell -filter {array hard_macro_margin hard_margin route_blockage_margin soft_margin}
+win_set_filter -class pseudo_bump -filter {deleted}
+win_set_filter -class voltage_area -filter {guardband}
+win_set_filter -class placement_blockage -filter {wiring} -layer {0-37}
+win_set_select_class {cell pin port bound rp_blockage tap routing_blockage shaping_blockage pg_region manufacturing_shape bump_region pseudo_bump pin_blockage routing_corridor_shape placement_attraction voltage_area topology_node topology_edge topology_repeater annotation_shape edit_group shape via via_region placement_blockage }
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPortShapeAccess -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showMargin -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPASite -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showVAGuardband -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showWiringGridNonPrefDir -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showOverlapBlockage -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRouteGuide -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPinGuide -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showIOGuide -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPseudoBumpDeleted -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showTextSelected -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellExtraText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showCellTextArea -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPortText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPortShapeText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPinText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPASiteArrayText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPASiteText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showMoveboundText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showMoveboundExtraText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPlacementAttractionText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRouteGuideText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPinGuideText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showIOGuideText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRoutingBlockageText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showShapingBlockageText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showPinBlockageText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showManufacturingShapeText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showVoltageAreaExtraText -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectDieArea -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectCoreArea -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectPortShape -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectMargin -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectFillInst -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectPASiteArray -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectPACore -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectWiringGrid -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectRPGroup -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectTextObject -value true
+win_set_filter -visible -class cell -filter {}
+win_set_filter -visible -class pseudo_bump -filter {}
+win_set_filter -visible -class voltage_area -filter {}
+win_set_filter -visible -class trackdef -filter {} -layer {}
+win_set_select_class -visible {cell pin port bound rp_group rp_blockage tap routing_guide routing_blockage shaping_blockage overlap_blockage pg_region manufacturing_shape bump_region pseudo_bump pin_blockage routing_corridor_shape block_shielding pin_guide placement_attraction io_guide voltage_area topology_node topology_edge topology_repeater annotation_shape core_area die_area site_row site_array text edit_group shape via via_region terminal fill_cell trackdef placement_blockage }
+win_set_filter -class cell -filter {array}
+win_set_filter -class pseudo_bump -filter {}
+win_set_filter -class voltage_area -filter {}
+win_set_filter -class site_row -filter {io}
+win_set_select_class {cell pin port bound rp_group rp_blockage tap routing_guide routing_blockage shaping_blockage overlap_blockage pg_region manufacturing_shape bump_region pseudo_bump pin_blockage routing_corridor_shape pin_guide placement_attraction io_guide voltage_area topology_node topology_edge topology_repeater annotation_shape core_area die_area site_row site_array text edit_group shape via via_region terminal fill_cell trackdef placement_blockage }
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {131.610 88.505}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {126.395 88.505}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {131.610 88.505}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {142.445 88.505}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {131.610 88.505}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {126.395 88.505}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {123.785 88.505}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {57.385 33.740}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {56.985 35.145}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {91.890 99.540}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {91.890 99.535}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {82.365 90.810}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {82.365 90.810}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {152.285 144.875}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {29.710 52.790}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {93.905 35.340}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {93.500 35.540}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {-2.990 99.535}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {134.425 -21.430}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {107.140 9.865}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {187.385 72.050}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {154.285 72.050}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {-36.495 36.745}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {95.705 37.950}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {80.260 81.280}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {80.260 81.080}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {80.260 81.080}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {80.210 81.030}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {80.160 81.080}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {80.060 81.080}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {79.860 81.280}

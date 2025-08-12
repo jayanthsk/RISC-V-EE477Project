@@ -1,0 +1,222 @@
+ 
+****************************************
+Report : timing
+        -path end
+        -delay min
+        -nets
+        -max_paths 200
+        -capacitance
+Design : SCCPU
+Version: S-2021.06-SP4
+Date   : Fri Mar 18 16:37:20 2022
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: BC0D88COM   Library: tcbn65gplusbc0d88
+Wire Load Model Mode: segmented
+
+Endpoint                         Path Delay     Path Required     Slack
+------------------------------------------------------------------------
+DP/rf/eachRegister[1].regis/eachDff[0].enDFF/d_ff/clk_r_REG34_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[1].enDFF/d_ff/clk_r_REG35_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[2].enDFF/d_ff/clk_r_REG36_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[3].enDFF/d_ff/clk_r_REG37_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[4].enDFF/d_ff/clk_r_REG38_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[5].enDFF/d_ff/clk_r_REG39_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[6].enDFF/d_ff/clk_r_REG40_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[7].enDFF/d_ff/clk_r_REG41_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[8].enDFF/d_ff/clk_r_REG42_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[9].enDFF/d_ff/clk_r_REG43_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[10].enDFF/d_ff/clk_r_REG44_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[11].enDFF/d_ff/clk_r_REG45_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[12].enDFF/d_ff/clk_r_REG46_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[13].enDFF/d_ff/clk_r_REG47_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[14].enDFF/d_ff/clk_r_REG48_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[15].enDFF/d_ff/clk_r_REG49_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[16].enDFF/d_ff/clk_r_REG50_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[17].enDFF/d_ff/clk_r_REG51_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[18].enDFF/d_ff/clk_r_REG52_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[19].enDFF/d_ff/clk_r_REG53_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[20].enDFF/d_ff/clk_r_REG54_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[21].enDFF/d_ff/clk_r_REG55_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[22].enDFF/d_ff/clk_r_REG56_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[23].enDFF/d_ff/clk_r_REG57_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[24].enDFF/d_ff/clk_r_REG58_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[25].enDFF/d_ff/clk_r_REG59_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[26].enDFF/d_ff/clk_r_REG60_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[27].enDFF/d_ff/clk_r_REG61_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[28].enDFF/d_ff/clk_r_REG62_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[29].enDFF/d_ff/clk_r_REG63_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[30].enDFF/d_ff/clk_r_REG64_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[1].regis/eachDff[31].enDFF/d_ff/clk_r_REG65_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[0].enDFF/d_ff/clk_r_REG66_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[1].enDFF/d_ff/clk_r_REG67_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[2].enDFF/d_ff/clk_r_REG68_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[3].enDFF/d_ff/clk_r_REG69_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[4].enDFF/d_ff/clk_r_REG70_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[5].enDFF/d_ff/clk_r_REG71_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[6].enDFF/d_ff/clk_r_REG72_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[7].enDFF/d_ff/clk_r_REG73_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[8].enDFF/d_ff/clk_r_REG74_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[9].enDFF/d_ff/clk_r_REG75_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[10].enDFF/d_ff/clk_r_REG76_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[11].enDFF/d_ff/clk_r_REG77_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[12].enDFF/d_ff/clk_r_REG78_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[13].enDFF/d_ff/clk_r_REG79_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[14].enDFF/d_ff/clk_r_REG80_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[15].enDFF/d_ff/clk_r_REG81_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[16].enDFF/d_ff/clk_r_REG82_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[17].enDFF/d_ff/clk_r_REG83_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[18].enDFF/d_ff/clk_r_REG84_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[19].enDFF/d_ff/clk_r_REG85_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[20].enDFF/d_ff/clk_r_REG86_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[21].enDFF/d_ff/clk_r_REG87_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[22].enDFF/d_ff/clk_r_REG88_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[23].enDFF/d_ff/clk_r_REG89_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[24].enDFF/d_ff/clk_r_REG90_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[25].enDFF/d_ff/clk_r_REG91_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[26].enDFF/d_ff/clk_r_REG92_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[27].enDFF/d_ff/clk_r_REG93_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[28].enDFF/d_ff/clk_r_REG94_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[29].enDFF/d_ff/clk_r_REG95_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[30].enDFF/d_ff/clk_r_REG96_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[2].regis/eachDff[31].enDFF/d_ff/clk_r_REG97_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[0].enDFF/d_ff/clk_r_REG98_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[1].enDFF/d_ff/clk_r_REG99_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[2].enDFF/d_ff/clk_r_REG100_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[3].enDFF/d_ff/clk_r_REG101_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[4].enDFF/d_ff/clk_r_REG102_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[5].enDFF/d_ff/clk_r_REG103_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[6].enDFF/d_ff/clk_r_REG104_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[7].enDFF/d_ff/clk_r_REG105_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[8].enDFF/d_ff/clk_r_REG106_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[9].enDFF/d_ff/clk_r_REG107_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[10].enDFF/d_ff/clk_r_REG108_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[11].enDFF/d_ff/clk_r_REG109_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[12].enDFF/d_ff/clk_r_REG110_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[13].enDFF/d_ff/clk_r_REG111_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[14].enDFF/d_ff/clk_r_REG112_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[15].enDFF/d_ff/clk_r_REG113_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[16].enDFF/d_ff/clk_r_REG114_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[17].enDFF/d_ff/clk_r_REG115_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[18].enDFF/d_ff/clk_r_REG116_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[19].enDFF/d_ff/clk_r_REG117_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[20].enDFF/d_ff/clk_r_REG118_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[21].enDFF/d_ff/clk_r_REG119_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[22].enDFF/d_ff/clk_r_REG120_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[23].enDFF/d_ff/clk_r_REG121_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[24].enDFF/d_ff/clk_r_REG122_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[25].enDFF/d_ff/clk_r_REG123_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[26].enDFF/d_ff/clk_r_REG124_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[27].enDFF/d_ff/clk_r_REG125_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[28].enDFF/d_ff/clk_r_REG126_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[29].enDFF/d_ff/clk_r_REG127_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[30].enDFF/d_ff/clk_r_REG128_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[3].regis/eachDff[31].enDFF/d_ff/clk_r_REG129_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[0].enDFF/d_ff/clk_r_REG130_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[1].enDFF/d_ff/clk_r_REG131_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[2].enDFF/d_ff/clk_r_REG132_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[3].enDFF/d_ff/clk_r_REG133_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[4].enDFF/d_ff/clk_r_REG134_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[5].enDFF/d_ff/clk_r_REG135_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[6].enDFF/d_ff/clk_r_REG136_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[7].enDFF/d_ff/clk_r_REG137_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[8].enDFF/d_ff/clk_r_REG138_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[9].enDFF/d_ff/clk_r_REG139_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[10].enDFF/d_ff/clk_r_REG140_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[11].enDFF/d_ff/clk_r_REG141_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[12].enDFF/d_ff/clk_r_REG142_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[13].enDFF/d_ff/clk_r_REG143_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[14].enDFF/d_ff/clk_r_REG144_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[15].enDFF/d_ff/clk_r_REG145_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[16].enDFF/d_ff/clk_r_REG146_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[17].enDFF/d_ff/clk_r_REG147_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[18].enDFF/d_ff/clk_r_REG148_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[19].enDFF/d_ff/clk_r_REG149_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[20].enDFF/d_ff/clk_r_REG150_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[21].enDFF/d_ff/clk_r_REG151_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[22].enDFF/d_ff/clk_r_REG152_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[23].enDFF/d_ff/clk_r_REG153_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[24].enDFF/d_ff/clk_r_REG154_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[25].enDFF/d_ff/clk_r_REG155_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[26].enDFF/d_ff/clk_r_REG156_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[27].enDFF/d_ff/clk_r_REG157_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[28].enDFF/d_ff/clk_r_REG158_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[29].enDFF/d_ff/clk_r_REG159_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[30].enDFF/d_ff/clk_r_REG160_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[4].regis/eachDff[31].enDFF/d_ff/clk_r_REG161_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[0].enDFF/d_ff/clk_r_REG162_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[1].enDFF/d_ff/clk_r_REG163_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[2].enDFF/d_ff/clk_r_REG164_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[3].enDFF/d_ff/clk_r_REG165_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[4].enDFF/d_ff/clk_r_REG166_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[5].enDFF/d_ff/clk_r_REG167_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[6].enDFF/d_ff/clk_r_REG168_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[7].enDFF/d_ff/clk_r_REG169_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[8].enDFF/d_ff/clk_r_REG170_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[9].enDFF/d_ff/clk_r_REG171_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[10].enDFF/d_ff/clk_r_REG172_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[11].enDFF/d_ff/clk_r_REG173_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[12].enDFF/d_ff/clk_r_REG174_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[13].enDFF/d_ff/clk_r_REG175_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[14].enDFF/d_ff/clk_r_REG176_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[15].enDFF/d_ff/clk_r_REG177_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[16].enDFF/d_ff/clk_r_REG178_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[17].enDFF/d_ff/clk_r_REG179_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[18].enDFF/d_ff/clk_r_REG180_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[19].enDFF/d_ff/clk_r_REG181_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[20].enDFF/d_ff/clk_r_REG182_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[21].enDFF/d_ff/clk_r_REG183_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[22].enDFF/d_ff/clk_r_REG184_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[23].enDFF/d_ff/clk_r_REG185_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[24].enDFF/d_ff/clk_r_REG186_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[25].enDFF/d_ff/clk_r_REG187_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[26].enDFF/d_ff/clk_r_REG188_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[27].enDFF/d_ff/clk_r_REG189_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[28].enDFF/d_ff/clk_r_REG190_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[29].enDFF/d_ff/clk_r_REG191_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[30].enDFF/d_ff/clk_r_REG192_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[5].regis/eachDff[31].enDFF/d_ff/clk_r_REG193_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[6].regis/eachDff[0].enDFF/d_ff/clk_r_REG194_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[6].regis/eachDff[1].enDFF/d_ff/clk_r_REG195_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[6].regis/eachDff[2].enDFF/d_ff/clk_r_REG196_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[6].regis/eachDff[3].enDFF/d_ff/clk_r_REG197_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[6].regis/eachDff[4].enDFF/d_ff/clk_r_REG198_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[6].regis/eachDff[5].enDFF/d_ff/clk_r_REG199_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[6].regis/eachDff[6].enDFF/d_ff/clk_r_REG200_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[6].regis/eachDff[7].enDFF/d_ff/clk_r_REG201_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/rf/eachRegister[6].regis/eachDff[8].enDFF/d_ff/clk_r_REG202_S1/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[0].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[1].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[2].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[4].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[5].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[6].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[7].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[8].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[9].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[10].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[11].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[12].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[13].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[14].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[15].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[16].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[17].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[18].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[19].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[20].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[21].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[22].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[23].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[24].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[25].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[26].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[27].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[28].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[29].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[30].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+DP/PCEXtoMEMPC/eachDff[31].enDFF/d_ff/q_reg/D (DFQD1)     0.13 f     0.04     0.09
+
+1

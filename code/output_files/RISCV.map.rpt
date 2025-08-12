@@ -1,0 +1,336 @@
+Analysis & Elaboration report for RISCV
+Fri Mar 18 17:22:49 2022
+Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Elaboration Summary
+  3. Parallel Compilation
+  4. Analysis & Elaboration Settings
+  5. Analysis & Elaboration Messages
+  6. Analysis & Elaboration Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2017  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel MegaCore Function License Agreement, or other 
+applicable license agreement, including, without limitation, 
+that your use is for the sole purpose of programming logic 
+devices manufactured by Intel and sold by Intel or its 
+authorized distributors.  Please refer to the applicable 
+agreement for further details.
+
+
+
++-----------------------------------------------------------------------------+
+; Analysis & Elaboration Summary                                              ;
++-------------------------------+---------------------------------------------+
+; Analysis & Elaboration Status ; Failed - Fri Mar 18 17:22:49 2022           ;
+; Quartus Prime Version         ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
+; Revision Name                 ; RISCV                                       ;
+; Top-level Entity Name         ; SCCPU                                       ;
+; Family                        ; Cyclone V                                   ;
+; Logic utilization (in ALMs)   ; N/A until Partition Merge                   ;
+; Total registers               ; N/A until Partition Merge                   ;
+; Total pins                    ; N/A until Partition Merge                   ;
+; Total virtual pins            ; N/A until Partition Merge                   ;
+; Total block memory bits       ; N/A until Partition Merge                   ;
+; Total PLLs                    ; N/A until Partition Merge                   ;
+; Total DLLs                    ; N/A until Partition Merge                   ;
++-------------------------------+---------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 12          ;
+; Maximum allowed            ; 6           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
++----------------------------+-------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Elaboration Settings                                                                                           ;
++---------------------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                                          ; Setting            ; Default Value      ;
++---------------------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                                          ; 5CGXFC7C7F23C8     ;                    ;
+; Top-level entity name                                                           ; SCCPU              ; RISCV              ;
+; Family name                                                                     ; Cyclone V          ; Cyclone V          ;
+; Use smart compilation                                                           ; Off                ; Off                ;
+; Enable parallel Assembler and TimeQuest Timing Analyzer during compilation      ; On                 ; On                 ;
+; Enable compact report table                                                     ; Off                ; Off                ;
+; Restructure Multiplexers                                                        ; Auto               ; Auto               ;
+; MLAB Add Timing Constraints For Mixed-Port Feed-Through Mode Setting Don't Care ; Off                ; Off                ;
+; Create Debugging Nodes for IP Cores                                             ; Off                ; Off                ;
+; Preserve fewer node names                                                       ; On                 ; On                 ;
+; OpenCore Plus hardware evaluation                                               ; Enable             ; Enable             ;
+; Verilog Version                                                                 ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                                    ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                                        ; Auto               ; Auto               ;
+; Safe State Machine                                                              ; Off                ; Off                ;
+; Extract Verilog State Machines                                                  ; On                 ; On                 ;
+; Extract VHDL State Machines                                                     ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                               ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                                      ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                                  ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                                         ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                                       ; On                 ; On                 ;
+; Parallel Synthesis                                                              ; On                 ; On                 ;
+; DSP Block Balancing                                                             ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                                              ; On                 ; On                 ;
+; Power-Up Don't Care                                                             ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                                    ; Off                ; Off                ;
+; Remove Duplicate Registers                                                      ; On                 ; On                 ;
+; Ignore CARRY Buffers                                                            ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                                          ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                                           ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                                       ; Off                ; Off                ;
+; Ignore LCELL Buffers                                                            ; Off                ; Off                ;
+; Ignore SOFT Buffers                                                             ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                                  ; Off                ; Off                ;
+; Optimization Technique                                                          ; Balanced           ; Balanced           ;
+; Carry Chain Length                                                              ; 70                 ; 70                 ;
+; Auto Carry Chains                                                               ; On                 ; On                 ;
+; Auto Open-Drain Pins                                                            ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                                           ; Off                ; Off                ;
+; Auto ROM Replacement                                                            ; On                 ; On                 ;
+; Auto RAM Replacement                                                            ; On                 ; On                 ;
+; Auto DSP Block Replacement                                                      ; On                 ; On                 ;
+; Auto Shift Register Replacement                                                 ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                                 ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                                   ; On                 ; On                 ;
+; Strict RAM Replacement                                                          ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                               ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                                          ; Off                ; Off                ;
+; Auto Resource Sharing                                                           ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                                              ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                                              ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                                   ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing                             ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                               ; Off                ; Off                ;
+; Timing-Driven Synthesis                                                         ; On                 ; On                 ;
+; Report Parameter Settings                                                       ; On                 ; On                 ;
+; Report Source Assignments                                                       ; On                 ; On                 ;
+; Report Connectivity Checks                                                      ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                                              ; Off                ; Off                ;
+; Synchronization Register Chain Length                                           ; 3                  ; 3                  ;
+; PowerPlay Power Optimization During Synthesis                                   ; Normal compilation ; Normal compilation ;
+; HDL message level                                                               ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                                 ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report                        ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report                              ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report                       ; 100                ; 100                ;
+; Clock MUX Protection                                                            ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                                     ; Off                ; Off                ;
+; Block Design Naming                                                             ; Auto               ; Auto               ;
+; SDC constraint protection                                                       ; Off                ; Off                ;
+; Synthesis Effort                                                                ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal                    ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                                            ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                                              ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                                     ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                                          ; On                 ; On                 ;
+; Automatic Parallel Synthesis                                                    ; On                 ; On                 ;
+; Partial Reconfiguration Bitstream ID                                            ; Off                ; Off                ;
++---------------------------------------------------------------------------------+--------------------+--------------------+
+
+
++---------------------------------+
+; Analysis & Elaboration Messages ;
++---------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Elaboration
+    Info: Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
+    Info: Processing started: Fri Mar 18 17:22:39 2022
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off RISCV -c RISCV --analysis_and_elaboration
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 6 of the 6 processors detected
+Info (12021): Found 2 design units, including 2 entities, in source file register.sv
+    Info (12023): Found entity 1: register File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/register.sv Line: 5
+    Info (12023): Found entity 2: register_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/register.sv Line: 25
+Warning (10229): Verilog HDL Expression warning at regfile.sv(88): truncated literal to match 32 bits File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/regfile.sv Line: 88
+Info (12021): Found 2 design units, including 2 entities, in source file regfile.sv
+    Info (12023): Found entity 1: regfile File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/regfile.sv Line: 7
+    Info (12023): Found entity 2: regfile_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/regfile.sv Line: 41
+Info (12021): Found 2 design units, including 2 entities, in source file mux32_1.sv
+    Info (12023): Found entity 1: mux32_1 File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux32_1.sv Line: 5
+    Info (12023): Found entity 2: mux32_1_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux32_1.sv Line: 34
+Info (12021): Found 2 design units, including 2 entities, in source file mux32x32_1.sv
+    Info (12023): Found entity 1: mux32x32_1 File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux32x32_1.sv Line: 5
+    Info (12023): Found entity 2: mux32x32_1_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux32x32_1.sv Line: 29
+Info (12021): Found 2 design units, including 2 entities, in source file enabledff.sv
+    Info (12023): Found entity 1: enableDFF File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/enableDFF.sv Line: 5
+    Info (12023): Found entity 2: enableDFF_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/enableDFF.sv Line: 18
+Info (12021): Found 2 design units, including 2 entities, in source file dff.sv
+    Info (12023): Found entity 1: D_FF File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/dff.sv Line: 5
+    Info (12023): Found entity 2: D_FF_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/dff.sv Line: 19
+Info (12021): Found 2 design units, including 2 entities, in source file decoder5_32.sv
+    Info (12023): Found entity 1: decoder5_32 File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/decoder5_32.sv Line: 5
+    Info (12023): Found entity 2: decoder5_32_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/decoder5_32.sv Line: 34
+Info (12021): Found 2 design units, including 2 entities, in source file decoder3_8.sv
+    Info (12023): Found entity 1: decoder3_8 File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/decoder3_8.sv Line: 5
+    Info (12023): Found entity 2: decoder3_8_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/decoder3_8.sv Line: 27
+Info (12021): Found 2 design units, including 2 entities, in source file decoder2_4.sv
+    Info (12023): Found entity 1: decoder2_4 File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/decoder2_4.sv Line: 5
+    Info (12023): Found entity 2: decoder2_4_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/decoder2_4.sv Line: 21
+Info (12021): Found 4 design units, including 4 entities, in source file zeroextend.sv
+    Info (12023): Found entity 1: zeroExtend File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/zeroExtend.sv Line: 5
+    Info (12023): Found entity 2: zeroExtend_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/zeroExtend.sv Line: 15
+    Info (12023): Found entity 3: signExtend File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/zeroExtend.sv Line: 30
+    Info (12023): Found entity 4: seTB File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/zeroExtend.sv Line: 38
+Info (12021): Found 2 design units, including 2 entities, in source file mux8_1.sv
+    Info (12023): Found entity 1: mux8_1 File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux8_1.sv Line: 5
+    Info (12023): Found entity 2: mux8_1_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux8_1.sv Line: 38
+Info (12021): Found 2 design units, including 2 entities, in source file mux4_1.sv
+    Info (12023): Found entity 1: mux4_1 File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux4_1.sv Line: 5
+    Info (12023): Found entity 2: mux4_1_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux4_1.sv Line: 21
+Info (12021): Found 2 design units, including 2 entities, in source file mux2_1.sv
+    Info (12023): Found entity 1: mux2_1 File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux2_1.sv Line: 5
+    Info (12023): Found entity 2: mux2_1_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux2_1.sv Line: 40
+Info (12021): Found 4 design units, including 4 entities, in source file math.sv
+    Info (12023): Found entity 1: mult File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/math.sv Line: 8
+    Info (12023): Found entity 2: shifter File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/math.sv Line: 38
+    Info (12023): Found entity 3: shifter_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/math.sv Line: 63
+    Info (12023): Found entity 4: mult_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/math.sv Line: 83
+Info (12021): Found 3 design units, including 3 entities, in source file fulladder.sv
+    Info (12023): Found entity 1: fullAdder File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/fullAdder.sv Line: 7
+    Info (12023): Found entity 2: fullAdder_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/fullAdder.sv Line: 25
+    Info (12023): Found entity 3: Adder File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/fullAdder.sv Line: 42
+Info (12021): Found 2 design units, including 2 entities, in source file datamem.sv
+    Info (12023): Found entity 1: datamem File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datamem.sv Line: 13
+    Info (12023): Found entity 2: datamem_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datamem.sv Line: 70
+Info (12021): Found 2 design units, including 2 entities, in source file alu_slice.sv
+    Info (12023): Found entity 1: alu_slice File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/alu_slice.sv Line: 7
+    Info (12023): Found entity 2: alu_slice_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/alu_slice.sv Line: 38
+Info (12021): Found 2 design units, including 2 entities, in source file alu.sv
+    Info (12023): Found entity 1: alu File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/alu.sv Line: 35
+    Info (12023): Found entity 2: alustim File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/alu.sv Line: 102
+Info (12021): Found 2 design units, including 2 entities, in source file adder_subtractor.sv
+    Info (12023): Found entity 1: adder_subtractor File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/adder_subtractor.sv Line: 6
+    Info (12023): Found entity 2: adder_subtractor_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/adder_subtractor.sv Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file instrddecode.sv
+    Info (12023): Found entity 1: instrddecode File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 4
+Info (12021): Found 2 design units, including 2 entities, in source file instructmem.sv
+    Info (12023): Found entity 1: instructmem File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instructmem.sv Line: 14
+    Info (12023): Found entity 2: instructmem_testbench File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instructmem.sv Line: 54
+Info (12021): Found 1 design units, including 1 entities, in source file sccpu.sv
+    Info (12023): Found entity 1: SCCPU File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/SCCPU.sv Line: 7
+Info (12021): Found 2 design units, including 2 entities, in source file instrfetch.sv
+    Info (12023): Found entity 1: instrFetch File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 5
+    Info (12023): Found entity 2: PC File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 45
+Info (12021): Found 1 design units, including 1 entities, in source file datapath.sv
+    Info (12023): Found entity 1: datapath File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 1
+Warning (10236): Verilog HDL Implicit Net warning at instrFetch.sv(18): created implicit net for "PC" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 18
+Critical Warning (10846): Verilog HDL Instantiation warning at datapath.sv(87): instance has no name File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 87
+Critical Warning (10846): Verilog HDL Instantiation warning at datapath.sv(88): instance has no name File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 88
+Info (12127): Elaborating entity "SCCPU" for the top level hierarchy
+Warning (10030): Net "zero" at SCCPU.sv(13) has no driver or initial value, using a default initial value '0' File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/SCCPU.sv Line: 13
+Warning (10030): Net "neg" at SCCPU.sv(13) has no driver or initial value, using a default initial value '0' File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/SCCPU.sv Line: 13
+Warning (10030): Net "overflow" at SCCPU.sv(13) has no driver or initial value, using a default initial value '0' File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/SCCPU.sv Line: 13
+Warning (10030): Net "rst" at SCCPU.sv(13) has no driver or initial value, using a default initial value '0' File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/SCCPU.sv Line: 13
+Info (12128): Elaborating entity "instrFetch" for hierarchy "instrFetch:IF" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/SCCPU.sv Line: 63
+Warning (10036): Verilog HDL or VHDL warning at instrFetch.sv(18): object "PC" assigned a value but never read File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 18
+Warning (10230): Verilog HDL assignment warning at instrFetch.sv(18): truncated value with size 64 to match size of target (1) File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 18
+Warning (10034): Output port "PCs" at instrFetch.sv(13) has no driver File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 13
+Info (12128): Elaborating entity "instructmem" for hierarchy "instrFetch:IF|instructmem:fetch" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 21
+Warning (10175): Verilog HDL warning at instructmem.sv(21): ignoring unsupported system task File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instructmem.sv Line: 21
+Warning (10850): Verilog HDL warning at instructmem.sv(39): number of words (13) in memory file does not match the number of elements in the address range [0:255] File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instructmem.sv Line: 39
+Info (10648): Verilog HDL Display System Task info at instructmem.sv(40): Running benchmark:  File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instructmem.sv Line: 40
+Warning (10030): Net "mem.data_a" at instructmem.sv(35) has no driver or initial value, using a default initial value '0' File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instructmem.sv Line: 35
+Warning (10030): Net "mem.waddr_a" at instructmem.sv(35) has no driver or initial value, using a default initial value '0' File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instructmem.sv Line: 35
+Warning (10030): Net "mem.we_a" at instructmem.sv(35) has no driver or initial value, using a default initial value '0' File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instructmem.sv Line: 35
+Info (12128): Elaborating entity "Adder" for hierarchy "instrFetch:IF|Adder:add4" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 24
+Info (12128): Elaborating entity "signExtend" for hierarchy "instrFetch:IF|signExtend:SiEx12" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 27
+Info (12128): Elaborating entity "signExtend" for hierarchy "instrFetch:IF|signExtend:SiEx20" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 28
+Info (12128): Elaborating entity "mux2_1" for hierarchy "instrFetch:IF|mux2_1:handlingJtype" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 32
+Info (12128): Elaborating entity "PC" for hierarchy "instrFetch:IF|PC:updatePC" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 41
+Info (12128): Elaborating entity "D_FF" for hierarchy "instrFetch:IF|PC:updatePC|D_FF:PCmodule[0].dffCurr" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/instrFetch.sv Line: 53
+Info (12128): Elaborating entity "instrddecode" for hierarchy "instrddecode:IDCode" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/SCCPU.sv Line: 66
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(45): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 45
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(63): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 63
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(81): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 81
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(99): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 99
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(117): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 117
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(135): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 135
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(153): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 153
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(171): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 171
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(189): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 189
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(207): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 207
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(225): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 225
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(243): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 243
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(261): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 261
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(279): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 279
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(297): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 297
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(315): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 315
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(333): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 333
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(351): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 351
+Warning (10059): Verilog HDL Case Statement warning at Instrddecode.sv(369): case item expression never matches the case expression because it contains an 'x' or 'z' value File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/Instrddecode.sv Line: 369
+Info (12128): Elaborating entity "datapath" for hierarchy "datapath:DP" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/SCCPU.sv Line: 70
+Warning (10034): Output port "ALUResult" at datapath.sv(21) has no driver File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 21
+Info (12128): Elaborating entity "regfile" for hierarchy "datapath:DP|regfile:rf" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 42
+Info (12128): Elaborating entity "decoder5_32" for hierarchy "datapath:DP|regfile:rf|decoder5_32:decoder" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/regfile.sv Line: 23
+Info (12128): Elaborating entity "decoder2_4" for hierarchy "datapath:DP|regfile:rf|decoder5_32:decoder|decoder2_4:d24" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/decoder5_32.sv Line: 15
+Info (12128): Elaborating entity "decoder3_8" for hierarchy "datapath:DP|regfile:rf|decoder5_32:decoder|decoder3_8:eachDec[0].d38_1" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/decoder5_32.sv Line: 28
+Info (12128): Elaborating entity "register" for hierarchy "datapath:DP|regfile:rf|register:eachRegister[1].regis" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/regfile.sv Line: 29
+Info (12128): Elaborating entity "enableDFF" for hierarchy "datapath:DP|regfile:rf|register:eachRegister[1].regis|enableDFF:eachDff[0].enDFF" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/register.sv Line: 18
+Info (12128): Elaborating entity "mux2_1" for hierarchy "datapath:DP|regfile:rf|register:eachRegister[1].regis|enableDFF:eachDff[0].enDFF|mux2_1:enableMux" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/enableDFF.sv Line: 12
+Info (12128): Elaborating entity "mux32x32_1" for hierarchy "datapath:DP|regfile:rf|mux32x32_1:mux1" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/regfile.sv Line: 37
+Info (12128): Elaborating entity "mux32_1" for hierarchy "datapath:DP|regfile:rf|mux32x32_1:mux1|mux32_1:eachMux[0].mux_32_1" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux32x32_1.sv Line: 24
+Info (12128): Elaborating entity "mux8_1" for hierarchy "datapath:DP|regfile:rf|mux32x32_1:mux1|mux32_1:eachMux[0].mux_32_1|mux8_1:mux1" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/mux32_1.sv Line: 26
+Info (12128): Elaborating entity "mux2_1" for hierarchy "datapath:DP|mux2_1:handlingPCsel" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 44
+Info (12128): Elaborating entity "zeroExtend" for hierarchy "datapath:DP|zeroExtend:zex20" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 47
+Info (12128): Elaborating entity "zeroExtend" for hierarchy "datapath:DP|zeroExtend:zex5" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 49
+Info (12128): Elaborating entity "mux4_1" for hierarchy "datapath:DP|mux4_1:handlingImmsize" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 50
+Info (12128): Elaborating entity "shifter" for hierarchy "datapath:DP|shifter:shiftpreHandling" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 51
+Info (12128): Elaborating entity "register" for hierarchy "datapath:DP|register:rdToEXRD" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 60
+Info (12128): Elaborating entity "register" for hierarchy "datapath:DP|register:WENtoWENEX" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 61
+Info (12128): Elaborating entity "register" for hierarchy "datapath:DP|register:ALUtoALUOEX" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 66
+Info (12128): Elaborating entity "register" for hierarchy "datapath:DP|register:ALUOtoALUOpEX" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 67
+Info (12128): Elaborating entity "alu" for hierarchy "datapath:DP|alu:ALUPLUSSHIFT" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 71
+Info (12128): Elaborating entity "alu_slice" for hierarchy "datapath:DP|alu:ALUPLUSSHIFT|alu_slice:slice_1" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/alu.sv Line: 58
+Info (12128): Elaborating entity "adder_subtractor" for hierarchy "datapath:DP|alu:ALUPLUSSHIFT|alu_slice:slice_1|adder_subtractor:add_sub" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/alu_slice.sv Line: 31
+Info (12128): Elaborating entity "fullAdder" for hierarchy "datapath:DP|alu:ALUPLUSSHIFT|alu_slice:slice_1|adder_subtractor:add_sub|fullAdder:adder" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/adder_subtractor.sv Line: 19
+Info (12128): Elaborating entity "zeroExtend" for hierarchy "datapath:DP|alu:ALUPLUSSHIFT|zeroExtend:neg_extend" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/alu.sv Line: 95
+Info (12128): Elaborating entity "datamem" for hierarchy "datapath:DP|datamem:dmm" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 86
+Warning (10175): Verilog HDL warning at datamem.sv(24): ignoring unsupported system task File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datamem.sv Line: 24
+Info (10264): Verilog HDL Case Statement information at datamem.sv(44): all case item expressions in this case statement are onehot File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datamem.sv Line: 44
+Error (10232): Verilog HDL error at datamem.sv(58): index 39 cannot fall outside the declared range [31:0] for vector "read_data" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datamem.sv Line: 58
+Error (10232): Verilog HDL error at datamem.sv(58): index 32 cannot fall outside the declared range [31:0] for vector "read_data" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datamem.sv Line: 58
+Warning (10240): Verilog HDL Always Construct warning at datamem.sv(55): inferring latch(es) for variable "i", which holds its previous value in one or more paths through the always construct File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datamem.sv Line: 55
+Error (10166): SystemVerilog RTL Coding error at datamem.sv(55): always_comb construct does not infer purely combinational logic. File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datamem.sv Line: 55
+Error (12152): Can't elaborate user hierarchy "datapath:DP|datamem:dmm" File: C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/datapath.sv Line: 86
+Info (144001): Generated suppressed messages file C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/output_files/RISCV.map.smsg
+Error: Quartus Prime Analysis & Elaboration was unsuccessful. 4 errors, 39 warnings
+    Error: Peak virtual memory: 4797 megabytes
+    Error: Processing ended: Fri Mar 18 17:22:49 2022
+    Error: Elapsed time: 00:00:10
+    Error: Total CPU time (on all processors): 00:00:19
+
+
++--------------------------------------------+
+; Analysis & Elaboration Suppressed Messages ;
++--------------------------------------------+
+The suppressed messages can be found in C:/Users/jayan/Documents/University Of Washington/2021-2022/Winter/EE 477/Final Project/code/output_files/RISCV.map.smsg.
+
+

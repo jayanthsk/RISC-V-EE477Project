@@ -1,0 +1,28 @@
+*lvsRulesFile: /home/lab.apps/vlsiapps/kits/tsmc/N65RF/1.0c/Calibre/lvs/calibre.lvs
+*lvsRunDir: ./lvs
+*lvsLayoutPaths: fsm.calibre.db
+*lvsLayoutPrimary: fsm
+*lvsLayoutLibrary: cad3
+*lvsLayoutView: layout
+*lvsLayoutGetFromViewer: 1
+*lvsSourcePath: fsm.src.net
+*lvsSourcePrimary: fsm
+*lvsSourceLibrary: cad3
+*lvsSourceView: schematic
+*lvsSourceGetFromViewer: 1
+*lvsSpiceFile: fsm.sp
+*lvsIgnorePorts: 1
+*lvsPowerNames: VDD!
+*lvsGroundNames: VSS
+*lvsERCDatabase: fsm.erc.results
+*lvsERCSummaryFile: fsm.erc.summary
+*lvsReportFile: fsm.lvs.report
+*cmnWarnLayoutOverwrite: 0
+*cmnWarnSourceOverwrite: 0
+*cmnShowOptions: 1
+*cmnSlaveHosts: {use {}} {hostName {}} {cpuCount {}} {a32a64 {}} {rsh {}} {maxMem {}} {workingDir {}} {layerDir {}} {mgcLibPath {}} {launchName {}}
+*cmnLSFSlaveTbl: {use 1} {totalCpus 1} {minCpus 1} {architecture {{}}} {minMemory {{}}} {resourceOptions {{}}} {submitOptions {{}}}
+*cmnGridSlaveTbl: {use 1} {totalCpus 1} {minCpus 1} {architecture {{}}} {minMemory {{}}} {resourceOptions {{}}} {submitOptions {{}}}
+*cmnFDILayoutLibrary: cad3
+*cmnFDILayoutView: layout
+*cmnFDIDEFLayoutPath: fsm.def
